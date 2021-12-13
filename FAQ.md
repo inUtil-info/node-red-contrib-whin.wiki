@@ -17,15 +17,18 @@ If you are sending something you consider "private", or you have any concern of 
 
 - Q: Is the whin node a whatsapp client?.
 - A: No, its a hosted relay;
-TL,DR: generally speaking, there are two kind of ways to send/receive messages on popular platforms like Whatsapp, Telegram, Signal,... One way is to implement some sort of client (thick or web), and the second one is using a proxy or relay that route your messages. The second option will allow you having the functionality WITHOUT you installing anything. In our case, just by using a node-red node, you will be sending and receiving plain post http requests to a whatsapp proxy we host on the cloud.
+TL,DR: generally speaking, there are two kind of ways to send/receive messages on popular platforms like Whatsapp, Telegram, Signal, Slack,... One way is to implement some sort of client (thick or web), and the second one is using a proxy or relay that route your messages.
+The first option will make you to install a set of tools / programs / browsers. The second option will allow you having the functionality WITHOUT you installing anything. In our case, just by using a single node-red node, you will be sending and receiving plain post http requests to a whatsapp proxy we host on the cloud. 
 
 --- 
 
-- Q: Do I have to install puppeteer (or something similar)?
+- Q: Do I have to install Puppeteer, Chromium, Phantom (or something similar) for whin-node to run?
 - A: No, you don't have to. Please see previous answer.
 
 ---
 
+- Q: how much HD space do I need on my drive to run whin-node?.
+- A: As of the time I am writing this lines, whin takes less than 200 KB. You will NOT find any thick client alternative, that takes less that 150 MB (yes: **M**B) off your HD.
 
 
 

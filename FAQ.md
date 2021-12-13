@@ -1,7 +1,10 @@
 ## Welcome to the node-red-contrib-whin FAQ page!
 
+---
+
 - Q: Can I send json data to WhatsApp with whin-node?.
-- A: Of course you can. Just make sure you set the payload data type to string, before sending the message.
+- A: Of course you can. Actually you can do both: send and receive json data. 
+Just make sure your flows are sending transforming payload data type to string (json2string), before sending the message.
 
 ---
 

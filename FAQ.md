@@ -16,6 +16,16 @@ If you are sending something you consider "private", or you have any concern of 
 ---
 
 - Q: Is the whin node a whatsapp client?.
-- A: No. The node will be sending plain post http requests to a whatsapp proxy we host on the cloud.
+- A: No, its a hosted relay;
+TL,DR: generally speaking, there are two kind of ways to send/receive messages on popular platforms like Whatsapp, Telegram, Signal,... One way is to implement some sort of client (thick or web), and the second one is using a proxy or relay that route your messages. The second option will allow you having the functionality WITHOUT you installing anything. In our case, just by using a node-red node, you will be sending and receiving plain post http requests to a whatsapp proxy we host on the cloud.
+
+--- 
+
+- Q: Do I have to install puppeteer (or something similar)?
+- A: No, you don't have to. Please see previous answer.
+
+---
+
+
 
 

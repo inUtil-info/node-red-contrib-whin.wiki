@@ -38,7 +38,14 @@ The first option will make you to install a set of tools / programs / browsers. 
 ---
 
 - Q: how much HD space do I need on my drive to run whin-node?.
-- A: As of the time I am writing this lines, whin takes less than 200 KB. You will NOT find any thick client alternative, that takes less that 150 MB (yes: **M**B) off your HD.
+- A: As of the time I am writing these lines, whin takes less than 200 KB. You will NOT find any thick client alternative, that takes less that 150 MB (yes: **M**B) off your HD.
+
+--- 
+
+- Q: why should I use whin-node instead of Telegram?
+
+- A: You don't have to. 
+We are long time users of Telegram nodes; tired of listening people saying: "_... it's awesome, if only I could access that through Whatsapp..._" we have created a service that we wanted for ourselves and believe in sharing it for free to other users; our attempt is to host and run the service at zero cost for everyone.  
 
 --- 
 

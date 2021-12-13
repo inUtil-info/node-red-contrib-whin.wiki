@@ -2,6 +2,16 @@
 
 ---
 
+- Q: Do I need to register as a user? Do you need any PII from me as a user? Do I need to share with you any kind of user/psw?
+- A: No. No. No.
+
+---
+
+- Q: How much time do you need to route a message to/from whatsapp Realm?
+- A: We are performance and metrics freaks, and we take time to deliver very seriously. If you suffer a delay over 1 second, let us know... there must be something not working on our side.
+
+---
+
 - Q: Can I send json data to WhatsApp with whin-node?.
 - A: Of course you can. Actually you can do both: send and receive json data. 
 Just make sure your flows are sending transforming payload data type to string (json2string), before sending the message.
@@ -30,5 +40,16 @@ The first option will make you to install a set of tools / programs / browsers. 
 - Q: how much HD space do I need on my drive to run whin-node?.
 - A: As of the time I am writing this lines, whin takes less than 200 KB. You will NOT find any thick client alternative, that takes less that 150 MB (yes: **M**B) off your HD.
 
+--- 
+
+- Q: what data do you keep?
+
+- A: the short answer is: as little as we can. Our data logs are removed after 30 days no matter what, we collect and use the logs to monitor the service, but we do NOT store longterm anything. This statement includes: numbers, tokens or messages.
+
+--- 
+
+- Q: Do you have an Abuse policy?
+
+- A: Yes; we will block, as much as we can anyone who is abusing our service. If you have any issues please use the contact form at our [web](https://inutil.info).
 
 

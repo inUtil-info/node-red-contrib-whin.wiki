@@ -3,10 +3,14 @@ Welcome to the node-red-contrib-whin FAQ page!
 - Q: Can I send json data to WhatsApp with whin-node?.
 - A: Of course you can. Just make sure you set the payload data type to string, before sending the message.
 
+---
+
 - Q: Are the messages you send secured?.
 - A: Short answer is: No; 
 TL,DR: your phone number and token will be sent in clear text over http to our proxy server; the server is the relay we share with you for free, to connect to whatsapp.
 If you are sending something you consider "private", or you have any concern of a Man-in-The-Middle inspection of the payload you send over our relay, we strongly recommend you encrypt the payload with a good cypher library. We will be happy to deliver the encrypted payload to your end. In other words, we cannot care less about the content of your messages. We do not watch, nor inspect, the content of our users messages, but obviously you should not trust on the wild internet.
+
+---
 
 - Q: Is the whin node a whatsapp client?.
 - A: No. The node will be sending plain post http requests to a whatsapp proxy we host on the cloud.

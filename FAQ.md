@@ -39,6 +39,7 @@ The first option will make you to install a set of tools / programs / browsers. 
 
 - Q: how much HD space do I need on my drive to run whin-node?.
 - A: As of the time I am writing these lines, whin takes less than 200 KB. You will NOT find any thick client alternative, that takes less that 150 MB (yes: **M**B) off your HD.
+This rational makes whin-node a good choice for devices with low resources that still want to use whatsapp to send/receive messages.
 
 --- 
 

@@ -3,7 +3,7 @@
 ---
 
 - Qs: Do I need to register as a user? Do you need any PII from me as a user? Do I need to share with you any kind of user/psw?
-- As: No. No. No.
+- As: Same answer for all questions: No.
 
 ---
 

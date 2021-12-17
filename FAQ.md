@@ -19,8 +19,8 @@ Just make sure your flows are transforming payload data type to string (json2str
 ---
 
 - Q: Are the messages you send secured?.
-- A: Short answer is: No; 
-TL,DR: your phone number and token will be sent in clear text over http to our proxy server; the server is the relay we share with you for free, to connect to whatsapp.
+- A: Short answer is: it depends; 
+TL,DR: your phone number and token will be sent ssl-encrypted over https to our proxy server; the server is the relay we share with you for free, to connect to whatsapp.
 If you are sending something you consider "private", or you have any concern of a Man-in-The-Middle inspection of the payload you send over our relay, we strongly recommend you encrypt the payload with a good cypher library. We will be happy to deliver the encrypted payload to your end. In other words, we cannot care less about the content of your messages. We do not watch, nor inspect, the content of our users messages, but obviously you should not trust on the wild internet.
 
 ---

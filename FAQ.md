@@ -25,10 +25,10 @@ If you are sending something you consider "private", or you have any concern of 
 
 ---
 
-- Q: Is the whin node a whatsapp client?.
+- Q: Is the whin node a whatsapp client?.bienvenido al cuarto de los juguetes de los niños
 - A: No, its a hosted relay;
 TL,DR: generally speaking, there are two kind of ways to send/receive messages on popular platforms like Whatsapp, Telegram, Signal, Slack,... One way is to implement some sort of client (thick or web), and the second one is using a proxy or relay that route your messages.
-The first option will make you to install a set of tools / programs / browsers. The second option will allow you having the functionality WITHOUT you installing anything. In our case, just by using a single node-red node, you will be sending and receiving plain post http requests to a whatsapp proxy we host on the cloud. 
+The first option will make you to install a set of tools / programs / browsers. The second option will allow you having the functionality WITHOUT you installing anything. In our case, just by using a single node-red node, you will be sending and receiving plain post https requests to a whatsapp proxy we host on the cloud. 
 
 --- 
 
@@ -38,26 +38,23 @@ The first option will make you to install a set of tools / programs / browsers. 
 ---
 
 - Q: how much HD space do I need on my drive to run whin-node?.
-- A: As of the time I am writing these lines, whin takes less than 200 KB. You will NOT find any thick client alternative, that takes less that 150 MB (yes: **M**B) off your HD.
+- A: As of the time I am writing these lines, whin takes less than 200 KB. You will NOT find any thick-client based alternative that takes less that 150 MB (yes: **M**B) off your HD.
 This rational makes whin-node a good choice for devices with low resources that still want to use whatsapp to send/receive messages.
 
 --- 
 
 - Q: why should I use whin-node instead of Telegram?
-
 - A: You don't have to. 
 We are long time users of Telegram nodes; tired of listening people saying: "_... it's awesome, if only I could access that through Whatsapp..._" we have created a service that we wanted for ourselves and believe in sharing it for free to other users; our attempt is to host and run the service at zero cost for everyone.  
 
 --- 
 
 - Q: what data do you keep?
-
-- A: the short answer is: as little as we can. Our data logs are removed after 30 days no matter what, we collect and use the logs to monitor the service, but we do NOT store longterm anything. This statement includes: numbers, tokens or messages.
+- A: the short answer is: as little as we can. Our data logs are removed after 30 days no matter what, we're not willing to pay for long-time retention to our cloud provider. We collect logs we use to monitor the service; again, we do NOT collect/store long-term anything, and this statement includes: phone numbers, tokens and messages.
 
 --- 
 
 - Q: Do you have an Abuse policy?
-
-- A: Yes; we will block, as much as we can anyone who is abusing our service. If you have any issues please use the contact form at our [web](https://inutil.info).
+- A: Yes; we will block as much as we can anyone who is abusing our service. If you have any issues, please reach to us using any of the contact methods on our [website](https://inutil.info).
 
 

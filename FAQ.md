@@ -25,7 +25,7 @@ If you are sending something you consider "private", or you have any concern of 
 
 ---
 
-- Q: Is the whin node a whatsapp client?.bienvenido al cuarto de los juguetes de los niños
+- Q: Is the whin node a whatsapp client?.
 - A: No, its a hosted relay;
 TL,DR: generally speaking, there are two kind of ways to send/receive messages on popular platforms like Whatsapp, Telegram, Signal, Slack,... One way is to implement some sort of client (thick or web), and the second one is using a proxy or relay that route your messages.
 The first option will make you to install a set of tools / programs / browsers. The second option will allow you having the functionality WITHOUT you installing anything. In our case, just by using a single node-red node, you will be sending and receiving plain post https requests to a whatsapp proxy we host on the cloud. 

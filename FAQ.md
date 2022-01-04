@@ -57,4 +57,8 @@ We are long time users of Telegram nodes; tired of listening people saying: "_..
 - Q: Do you have an Abuse policy?
 - A: Yes; we will block as much as we can anyone who is abusing our service. If you have any issues, please reach to us using any of the contact methods on our [website](https://inutil.info).
 
+--- 
+
+- Q: Is there a self-hosted version of whin?
+- A: Not yet; we have not invested time to create a step-by-step guide to teach you how to deploy the whin backend on a selfhosted environment. Until this happens, you need to keep using the shared number approach.
 

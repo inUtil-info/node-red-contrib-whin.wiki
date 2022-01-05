@@ -1,4 +1,3 @@
-## Welcome to the node-red-contrib-whin FAQ page!
 
 ---
 

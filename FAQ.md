@@ -17,17 +17,20 @@ Just make sure your flows are transforming payload data type to string (json2str
 
 ---
 
-- Q: Are the messages you send secured?.
+- Q: Are the messages of whin-send secured?.
 - A: Short answer is: it depends; 
 TL,DR: your phone number and token will be sent ssl-encrypted over https to our proxy server; the server is the relay we share with you for free, to connect to whatsapp.
 If you are sending something you consider "private", or you have any concern of a Man-in-The-Middle inspection of the payload you send over our relay, we strongly recommend you encrypt the payload with a good cypher library. We will be happy to deliver the encrypted payload to your end. In other words, we cannot care less about the content of your messages. We do not watch, nor inspect, the content of our users messages, but obviously you should not trust on the wild internet.
 
+
+---
+
+- Q: Are the messages received in whin-receive or whin-confirm secured?
+- A: When we receive a message from you in our gateway, the message uses Whatsapp end-2-end encryption. We use Blowfish encryption to rely from our backend. whin-receive will connect to our backend through a secure websocket. The message that will travel was previously encrypted with a combination of your token and will hit your NR encrypted. whin-receive will desencrypt the message for you with the same Blowfish algorithm. Again, while this delivers some consistent privacy to your communications, this ain't military-class security. You may use further encryption methods or avoid this channel for secret content.
 ---
 
 - Q: Is the whin node a whatsapp client?.
-- A: No, its a hosted relay;
-TL,DR: generally speaking, there are two kind of ways to send/receive messages on popular platforms like Whatsapp, Telegram, Signal, Slack,... One way is to implement some sort of client (thick or web), and the second one is using a proxy or relay that route your messages.
-The first option will make you to install a set of tools / programs / browsers. The second option will allow you having the functionality WITHOUT you installing anything. In our case, just by using a single node-red node, you will be sending and receiving plain post https requests to a whatsapp proxy we host on the cloud. 
+- A: No, it is a 2-way communication method between your NR and our backend. We host a whatsapp client that will be sending and receiving messages to/from you. Outgoing messages will be sent by our gateway to your number, assuming you asked us to in the signup step.
 
 --- 
 
@@ -36,13 +39,13 @@ The first option will make you to install a set of tools / programs / browsers. 
 
 ---
 
-- Q: how much HD space do I need on my drive to run whin-node?.
+- Q: how much HD space do I need on my drive to run whin?.
 - A: As of the time I am writing these lines, whin takes less than 200 KB. You will NOT find any thick-client based alternative that takes less that 150 MB (yes: **M**B) off your HD.
-This rational makes whin-node a good choice for devices with low resources that still want to use whatsapp to send/receive messages.
+This rational makes whin a good choice for devices with low resources that still want to use whatsapp to send/receive messages.
 
 --- 
 
-- Q: why should I use whin-node instead of Telegram?
+- Q: why should I use whin instead of Telegram?
 - A: You don't have to. 
 We are long time users of Telegram nodes; tired of listening people saying: "_... it's awesome, if only I could access that through Whatsapp..._" we have created a service that we wanted for ourselves and believe in sharing it for free to other users; our attempt is to host and run the service at zero cost for everyone.  
 

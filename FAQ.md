@@ -11,6 +11,15 @@
 
 ---
 
+- Q: Is this service reliable?, can I count on it running 99.999% of the time?
+- A: Short answer is: No.
+TL,DR: the backend service whin needs to run is "shared", and you are sharing it with "us": the maintainers. 
+We are quite confident it is rock-solid, and could achieve a 99.999% SLA easily... BUT we're NOT providing a service, and this is NOT a business for us. As a consequence, we could (and will) pause the service at anytime - we tend to do it on the weekends. In fact we pause it everytime we want to roll-out, or test, new features we're building as part of the service whin is providing us and our home-Labs.
+That said, when we're not around, the backend is up and running all of the time. 
+We thought to roll out a "status" page to inform about planned outages, but this is a low priority for us now. Maybe a couple of issues opened can change our minds.
+
+---
+
 - Q: Can I send json data to WhatsApp with whin-node?.
 - A: Of course you can. Actually you can do both: send and receive json data. 
 Just make sure your flows are transforming payload data type to string (json2string), before sending the message.

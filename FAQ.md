@@ -73,3 +73,14 @@ We are long time users of Telegram nodes; tired of listening people saying: "_..
 - Q: Is there a self-hosted version of whin?
 - A: Not yet; we have not invested time to create a step-by-step guide to teach you how to deploy the whin backend on a selfhosted environment. Until this happens, you need to keep using the shared number approach.
 
+
+--- 
+
+- Q: If I lose the token, how do I recover it?
+- A: If you lose the token, just send a "signup" text to whin, and you'll get it again. Any user will eventually "lose" the token after 30 days of inactivity... anytime you send a message through whin, the 30 days count-down starts.
+
+---
+
+- Q: Who is supporting the cost of running the service?, is there any internet BOT used behind it?.
+- A: Whin is free to use, by design. Whin is not a bot but a whatsapp shared gateway, and behind it you would find the bridge we're using for our home-Labs; we decided to share it with the community. The cost of running whin is supported by its designers and maintainers, who don't have plans to change the principle of not charging anyone for using the gateway.
+

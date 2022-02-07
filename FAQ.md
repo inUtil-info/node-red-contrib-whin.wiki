@@ -16,7 +16,7 @@
 TL,DR: the backend service whin needs to run is "shared", and you are sharing it with "us": the maintainers. 
 We are quite confident it is rock-solid, and could achieve a 99.999% SLA easily... BUT we're NOT providing a service, and this is NOT a business for us. As a consequence, we could (and will) pause the service at anytime - we tend to do it on the weekends. In fact we pause it everytime we want to roll-out, or test, new features we're building as part of the service whin is providing us and our home-Labs.
 That said, when we're not around, the backend is up and running all of the time. 
-We rolled out a "status" page to inform about planned outages, you can check out here: https://status.inutil.info  (look under whin)
+We rolled out a "status" page to inform about planned outages, you can check out here: https://status.inutil.info/history/whin
 ---
 
 - Q: Can I send json data to WhatsApp with whin-node?.

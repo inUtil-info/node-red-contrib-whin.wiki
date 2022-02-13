@@ -1,3 +1,6 @@
+- Qs: what can I do if the shared number is banned?
+- As: Nothing. This service wont work anymore.
+
 
 ---
 

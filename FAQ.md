@@ -1,5 +1,5 @@
 - Qs: what can I do if the shared number is banned?
-- As: Nothing. This service wont work anymore.
+- As: Nothing, this service wont work anymore.
 
 
 ---

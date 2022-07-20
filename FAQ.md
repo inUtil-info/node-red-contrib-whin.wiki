@@ -1,8 +1,3 @@
-- Qs: what can I do if the shared number is banned?
-- As: Nothing, this service wont work anymore.
-
-
----
 
 - Qs: Do I need to register as a user? Do you need any PII from me as a user? Do I need to share with you any kind of user/psw?
 - As: Same answer for all questions: No.
@@ -85,4 +80,16 @@ We are long time users of Telegram nodes; tired of listening people saying: "_..
 
 - Q: Who is supporting the cost of running the service?, is there any internet BOT used behind it?.
 - A: Whin is free to use, by design. Whin is not a bot but a whatsapp shared gateway, and behind it you would find the bridge we're using for our home-Labs; we decided to share it with the community. The cost of running whin is supported by its designers and maintainers, who don't have plans to change the principle of not charging anyone for using the gateway.
+
+--- 
+
+- Qs: I am running a business and I like whin, can I use it to support some of my business processes?
+- As: You can use whin for your business if you wish, it's free. However, we (the maintainers) are NOT part of your business, and we cannot care less about how it goes. If we stop whin for whatever reason, do not react as if we were part your IT Team cause we are NOT.
+
+--- 
+
+- Qs: what can I do if the shared number is banned?
+- As: Nothing, this service wont work anymore.
+
+---
 

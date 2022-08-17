@@ -93,3 +93,12 @@ We are long time users of Telegram nodes; tired of listening people saying: "_..
 
 ---
 
+
+- Qs: what can I do if the shared number is banned?
+- As: Nothing, this service wont work anymore.
+
+---
+
+- Qs: From time to time I have receive messages from whin from a different phone number than the one used to signup and get my token. Am I doing something wrong on my side, or is it how whin works?
+- As: The whin free gateway is using always the same number to deliver and listen to messages. However, when we do some testing, roll out new features, or perform system upgrades, sometimes we switch to a different number to avoid delivery disruptions to the whin users community... This is not always the case, we switch numbers only when we believe it is going to take us more than an hour or so to complete our testings.
+Nevertheless, the wild internet is full of scams and spammers; if you ever receive weird things associated with whin, we strongly recommend opening an issue on the repo and let us know. Also, you always can block the number sending you a whatsapp.

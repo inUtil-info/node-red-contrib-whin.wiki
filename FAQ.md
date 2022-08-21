@@ -107,4 +107,4 @@ Nevertheless, the wild internet is full of scams and spammers; if you ever recei
 ---
 
 - Qs: is there any limit on the service?.
-- As: Yes. Due to users abusing, we set an hourly rate limit set of 10 messages per user. When you reach 10 msg in one hour you need to wait, otherwise whin wont work for you. This is something we implemented as a consequence of the abuse usage of the service.
+- As: Yes. Due to users abusing, we set an hourly rate limit of 10 messages per user. When you reach 10 msg in one hour your msgs will not be delivered till the timer is reset. Whin will send you a reminder of the limit as a response of each request. If you don't adjust how your runtime works and get to 50 msgs in 1 hr, your IP will be blocked. This is something we implemented as a consequence of the abuse usage of the service.

@@ -107,4 +107,9 @@ Nevertheless, the wild internet is full of scams and spammers; if you ever recei
 ---
 
 - Qs: is there any limit on the service?.
-- As: Yes. Due to users abusing, we set an hourly rate limit of 10 messages per user. When you reach 10 msg in one hour your msgs will not be delivered till the timer is reset. Whin will send you a reminder of the limit as a response of each request. If you don't adjust how your runtime works and get to 50 msgs in 1 hr, your IP will be blocked. This is something we implemented as a consequence of the abuse usage of the service.
+- As: Yes. Due to users abusing, we set an hourly rate limit of 10 messages per user. When you reach 10 msg in one hour your msgs will not be delivered till the timer is reset. Whin will send you a reminder of the limit as a response of each request. If you don't adjust how your runtime works and get to 50 msgs in 1 hr, your IP will be blocked and your phone number blacklisted. This is something we implemented as a consequence of the abuse usage of the service.
+
+---
+
+- Qs: what happens if go over the 50 msg/hr limit?.
+- As: Your token will be removed, and your whatsapp number will be blacklisted for abusing whin. If you feel like you deserve another chance, you can send an email to info@inutil.info to let us know why you got banned, and why you wont be banned again; if we agree to remove your number from our blacklist, we will let you know and you will be able to signup again.

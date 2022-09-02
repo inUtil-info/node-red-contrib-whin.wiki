@@ -94,12 +94,6 @@ If you have any issues, please reach to us using any of the contact methods on o
 
 ---
 
-
-- Qs: what can I do if the shared number is banned?
-- As: Nothing, this service wont work anymore.
-
----
-
 - Qs: From time to time I have receive messages from whin from a different phone number than the one used to signup and get my token. Am I doing something wrong on my side, or is it how whin works?
 - As: The whin free gateway is using always the same number to deliver and listen to messages. However, when we do some testing, roll out new features, or perform system upgrades, sometimes we switch to a different number to avoid delivery disruptions to the whin users community... This is not always the case, we switch numbers only when we believe it is going to take us more than an hour or so to complete our testings.
 Nevertheless, the wild internet is full of scams and spammers; if you ever receive weird things associated with whin, we strongly recommend opening an issue on the repo and let us know. Also, you always can block the number sending you a whatsapp.
@@ -113,3 +107,10 @@ Nevertheless, the wild internet is full of scams and spammers; if you ever recei
 
 - Qs: what happens if go over the 50 msg/hr limit?.
 - As: Your token will be removed, and your whatsapp number will be blacklisted for abusing whin. If you feel like you deserve another chance, you can send an email to info@inutil.info to let us know why you got banned, and why you wont be banned again; if we agree to remove your number from our blacklist, we will let you know and you will be able to signup again.
+
+---
+
+- Qs: If I am a rapidAPI's whin subscriber, what happens if I reach any of the anti-abuse limits?.
+- As: Whin useres who are coming from rapidAPI freemium subscriptions, don't have any limits or filters. All requests coming from rapidAPI are "whitelisted", meaning there's no anti-abuse filter applied.
+If for some reason a user experience any limitation, please let us know: info@inutil.info as there must be a bug on whin's back-end.
+

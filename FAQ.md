@@ -111,6 +111,6 @@ Nevertheless, the wild internet is full of scams and spammers; if you ever recei
 ---
 
 - Qs: If I am a rapidAPI's whin subscriber, what happens if I reach any of the anti-abuse limits?.
-- As: Whin useres who are coming from rapidAPI freemium subscriptions, don't have any limits or filters. All requests coming from rapidAPI are "whitelisted", meaning there's no anti-abuse filter applied.
+- As: Whin users who are coming from rapidAPI freemium subscriptions, don't have any limits or filters. All requests coming from rapidAPI are "whitelisted", meaning there's no anti-abuse filter applied.
 If for some reason a user experience any limitation, please let us know: info@inutil.info as there must be a bug on whin's back-end.
 

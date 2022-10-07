@@ -4,6 +4,7 @@
 - As: Dec 2022. The reason is simple: whin was born as a side project that was designed to be used by a handful of users (for the maintainers, our friends and family). It was not engineered to handle well over 1M requests daily (real numbers from August 2022). As a consequence we decided to stop patching the back-end here and there, and build it again from scratch. 
 We evaluated the options we had, and making it backwards compatible was too complex for a service that, at the end of the day, is FREE. So the decision we made was a complete "rip and replace".
 Our expectation is having the new back-end ready before EOLing the current version of whin.
+You can start trying WHIN v2 through rapidAPI. While nodes are being released, you can start using the service with simple NR core nodes. Take a look at this post: https://discourse.nodered.org/t/whin-whatsapp-gateway-new-version-beta and please share your thoughts.
 
 ---
 
